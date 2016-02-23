@@ -11,7 +11,7 @@ Zwei große Punkte sollen sein:
 
 * Ich bin nicht ich im Internet (sondern ein anderer)
 
-Ziele:
+Ziele:  
 1) Wir müssen schauen wer zum Mitarbeiten infrage kommt  
 2) Wir müssen uns synchronisieren und ausarbeiten was wir sagen wollen  
 3) Wir müssen Quellen und Ideen zusammenhorten  
