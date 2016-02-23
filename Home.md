@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=aW0otG1buB8
+
 Welcome to the mememagic wiki!
 
 Kurz: Also ich hab dieses [Buch](http://www.matthes-seitz-berlin.de/buch/im-schwarm.html) gelesen und musste mich furchtbar ärgern und möchte eine Gegendarstellung liefern.
