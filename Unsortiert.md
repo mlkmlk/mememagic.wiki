@@ -38,3 +38,20 @@ Manche Staaten haben weniger Ambitionen in die Sphären des Internets einzugreif
 Einleitung: Als Amerika entdeckt wurde kamen zuerst: Händler und Missionare, Abenteurer, Goldsucher, Kartographen, Naturforscher. Philosophen und Menschen mit der Fähigkeit, diese eruptionsrtige Entwicklung zu erfassen, zogen vor dafür nicht ihre Komfortzone zu verlassen. Sie hatten zuviel 'stack' in die alte Welt, um der neuen mit der Neugier des mittellosen Abenteuerers zu begegnen, geschweige denn alles dafür zurückzulassen.
 
 https://digg.com/2016/david-bowie-and-the-internet
+
+Einleitung: 
+
+Ich glaube, als Amerika entdeckt wurde, kamen zuerst: Händler und Missionare, dann: Abenteurer, Goldsucher, Verbrecher, Flüchtlinge, Traumtänzer. Philosophen und Menschen mit der Fähigkeit, 
+diese eruptionsartige Entwicklung geistig zu erfassen, zogen vor, das aus sicherer Entfernung zu tun. 
+Noch zu sehr der alten Welt verhaftet, um der neuen mit der Neugier des mittellosen Abenteuerers zu begegnen, aber nicht genug, um sich ihrer völlig abspenstig zu machen.
+
+Es finden ambitionierte Versuche statt, die neue Erfindung nach technischen (naturwissenschaftlichen), soziologischen (politischen), psychologischen (existentialistischen) Kategorien hin abzutasten -
+eine Sphinx wird unschädlich gemacht, wenn ihr Geheimnis gelüftet ist. Je nach Ausgang der Untersuchung werden Atteste ausgestellt, die wahlweise Ablehnung oder Euphorie der Sache rationalisieren 
+sollen. So weit zur wissenschaftlichen Strategie. Allerdings ist mir bisher keine Erklärung bekannt, die eine Entdeckung plausibler macht: Hat sich nicht der Mensch wieder einmal durch technische 
+Mittel eine neue Welt eröffnet? Gab es ein "Vom Nutzen und Nachtheil des neuen Kontinents"? Von der persönlichen Entscheidung, die nova terra zu ignorieren, die jeweils zwei oder drei Generationen 
+vergönnt gewesen ist, einmal abgesehen.
+
+Ist die Rede also von einer Art Territorium, wäre die Sache klar, Kartographen und Politiker, Geologen und Entdecker legen los und machen den neuen Raum* (*Carl Schmitt) versteh-, dien- und nutzbar.
+Aber dabei betrügt man das Phänomen um eine zweite Achse: nach außen hin ist es der Ort, das virtuelle Pendant zur Heimat, nach innen ist es ein state of mind. Es ist die Mischung aus dem Ort, an dem
+wir in unseren Träumen sind und einem fremden Planeten. Paradoxerweise dezentral und zentriert zugleich, es ist überall aber vor allem in unseren Köpfen.
+Zu den Kartographen und Politikern, Geologen und Entdeckern kommen also Traumdeuter und Theologen, Astrologen und Astronomen hinzu, die wir anzuheuern nicht umhin kommen.
