@@ -56,7 +56,7 @@ https://www.vice.com/read/the-berensteain-bears-conspiracy-theory-that-has-convi
 https://www.youtube.com/watch?v=aW0otG1buB8
 
 Borges:
-Geschichte von der idealistischen Gesellschaft im Ural
+http://art.yale.edu/file_columns/0000/0066/borges.pdf
 
 Baudelaire:
 Der Albatross (George)
