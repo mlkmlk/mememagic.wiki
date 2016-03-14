@@ -57,6 +57,7 @@ https://www.youtube.com/watch?v=aW0otG1buB8
 
 Borges:
 http://art.yale.edu/file_columns/0000/0066/borges.pdf
+https://en.wikipedia.org/wiki/Tinkerbell_effect
 
 Baudelaire:
 Der Albatross (George)
