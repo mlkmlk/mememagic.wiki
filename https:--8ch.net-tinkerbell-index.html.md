@@ -1,3 +1,8 @@
+https://8ch.net/tinkerbell/index.html
+https://8ch.net/tinkerbell/index.html
+https://8ch.net/tinkerbell/index.html
+
+
 https://www.youtube.com/watch?v=aW0otG1buB8
 
 Welcome to the mememagic wiki!
